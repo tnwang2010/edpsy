@@ -3,5 +3,6 @@
   {"week": 2, "topic": "認知發展", "content": "week02/content.py"},
   {"week": 3, "topic": "社會與道德發展", "content": "week03/content.py"},
   {"week": 4, "topic": "認知取向學習理論", "content": "week04/content.py"},
-  {"week": 5, "topic": "行為取向與社會認知取向學習理論", "content": "week05/content.py"}
+  {"week": 5, "topic": "行為取向與社會認知取向學習理論", "content": "week05/content.py"},
+  {"week": 6, "topic": "社會認知取向（續）與以教師為中心的教學", "content": "week06/content.py"}
 ]
